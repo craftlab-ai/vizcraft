@@ -15,7 +15,7 @@ Skill em português brasileiro para transformar uma ideia em um mundo 3D interat
 2. Peça uma cena, por exemplo: "Cria uma vila de fantasia explorável ao entardecer."
 3. O agente deve entregar um diretório com `index.html`, instruções para executar e uma captura real da cena.
 
-A receita inicial em `examples/vila-fantasia/` é um protótipo web autocontido. Abra `index.html` em um navegador moderno. Algumas restrições de segurança podem exigir servir o diretório com um servidor local (`python -m http.server`).
+A receita inicial em `examples/vila-fantasia/` é um protótipo web que carrega Three.js 0.187.0 e OrbitControls de uma versão fixada do jsDelivr. É necessário acesso à internet quando a biblioteca não está em cache. Sirva o diretório com um servidor local (`python -m http.server`) e abra o endereço indicado no terminal.
 
 ## O que diferencia a entrega
 
