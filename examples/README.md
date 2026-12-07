@@ -1,28 +1,28 @@
-# Exemplos do VizCraft
+# VizCraft examples
 
-Os três mundos abaixo estão implementados como ambientes selecionáveis dentro de um único protótipo interativo. Abra a demo e use os botões de mundo na faixa inferior para alternar entre eles.
+The three worlds below are selectable environments in one interactive prototype. Open the demo and use the world buttons along the bottom to switch between them.
 
-| Mundo | Ambiente | O que explorar |
+| World | Setting | What to explore |
 | --- | --- | --- |
-| **Bosque das Lanternas** | Floresta fantástica com névoa e luzes | Procure os fragmentos luminosos e os pontos de interesse. |
-| **Cidade Neon** | Ruas urbanas iluminadas depois da chuva | Explore a mudança de cenário e os marcos da cidade. |
-| **Ilha Suspensa** | Ruínas entre nuvens | Explore as estruturas e os pontos de interesse da ilha. |
+| **Lanternwood** | A misty, glowing fantasy forest | Find the glowing fragments and points of interest. |
+| **Neon City** | Urban streets lit after the rain | Explore the changing scene and city landmarks. |
+| **Skybound Isle** | Ruins floating among the clouds | Explore the island's structures and points of interest. |
 
-## Como executar
+## Run the demo
 
-Os três mundos usam a mesma demo web:
+All three worlds use the same web demo:
 
-1. Entre em [`vila-fantasia/`](./vila-fantasia/).
-2. Siga as instruções de [`vila-fantasia/README.md`](./vila-fantasia/README.md) para iniciar um servidor local.
-3. Abra no navegador o endereço local indicado pelo servidor e selecione Bosque, Cidade Neon ou Ilha Suspensa.
+1. Open [`vila-fantasia/`](./vila-fantasia/).
+2. Follow [`vila-fantasia/README.md`](./vila-fantasia/README.md) to start a local server.
+3. Open the local address shown by the server and select Lanternwood, Neon City, or Skybound Isle.
 
-A demo usa Three.js 0.187.0 e OrbitControls por URLs fixadas do jsDelivr. A primeira abertura requer internet para carregar essas dependências.
+The demo uses Three.js 0.187.0 and OrbitControls from pinned jsDelivr URLs. The first load needs internet access to fetch these dependencies.
 
-## Controles disponíveis
+## Controls
 
-- Arraste para olhar ao redor e use a roda do mouse para aproximar ou afastar.
-- Toque em um marco para ver seu ponto de interesse.
-- Use **Coletar perto de mim** (ou a tecla **E**) para pegar um fragmento próximo.
-- Use **Passeio guiado** para ver os pontos da cena e o botão de lua para alternar a iluminação.
+- Drag to look around and use the mouse wheel to zoom.
+- Click a landmark to read about its point of interest.
+- Use **Collect Nearby** (or press **E**) to collect a nearby fragment.
+- Use **Guided Tour** to see the scene's landmarks and the moon button to toggle the lighting.
 
-Os nomes descrevem os ambientes de fantasia desta demo, não lugares reais.
+The names describe fantasy settings in this demo, not real places.
