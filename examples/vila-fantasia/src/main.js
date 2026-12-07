@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import { OrbitControls } from '../vendor/controls/OrbitControls.js';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 
 const mount = document.querySelector('#scene');
 const scene = new THREE.Scene();
