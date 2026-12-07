@@ -11,7 +11,7 @@ cd examples/vila-fantasia
 python -m http.server 8000
 ```
 
-Acesse `http://localhost:8000`. Depois da instalação local, a cena não depende de serviços externos.
+Acesse `http://localhost:8000`. A cena carrega Three.js 0.187.0 e OrbitControls de URLs fixas no jsDelivr; mantenha acesso à internet para carregar a biblioteca se ela não estiver em cache.
 
 ## Controles
 
@@ -28,6 +28,6 @@ Acesse `http://localhost:8000`. Depois da instalação local, a cena não depend
 - [x] Coleta próxima aumenta o progresso uma vez por fragmento. Clique direto nos marcos também atualiza a ficha.
 - [x] Progresso e XP avançam juntos; reiniciar zera o progresso atual.
 - [x] Passeio guiado percorre pontos; reinício restaura a coleta do bioma atual.
-- [x] Fluxos de interação validados no navegador em desktop e mobile; console sem erros após adicionar o favicon e corrigir os caminhos de importação.
+- [x] Validado em navegador desktop e mobile: canvas renderizado, troca de biomas, passeio guiado, alternância dia/noite, coleta por botão, layout mobile sem rolagem horizontal e console sem erros.
 
 A captura deve ser feita diretamente no navegador depois da verificação visual; não use uma imagem gerada ou uma prévia do código como prova.
