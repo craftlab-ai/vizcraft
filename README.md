@@ -17,6 +17,16 @@ A skill for turning an idea into an interactive 3D world that runs in a web brow
 
 The starter recipe in `examples/vila-fantasia/` is a web prototype that loads Three.js 0.187.0 and OrbitControls from pinned jsDelivr URLs. Internet access is required on first load when the library is not cached. Serve the directory with a local server (`python -m http.server`) and open the address shown in the terminal.
 
+## Examples
+
+One interactive demo with three explorable worlds. Switch between them with the buttons at the bottom of the screen.
+
+| Lanternwood | Neon City | Skybound Isle |
+| --- | --- | --- |
+| ![Lanternwood: a misty fantasy forest with a river and cabins](docs/assets/lanternwood.png) | ![Neon City: towers on a rain-soaked night street](docs/assets/neon-city.png) | ![Skybound Isle: a floating island with a ruined arch](docs/assets/skybound-isle.png) |
+
+Run it locally: `cd examples/vila-fantasia && python -m http.server`, then open the address shown. See [`examples/README.md`](examples/README.md) for controls.
+
 ## What makes the result work
 
 The scene starts with a composed view, distinct object shapes, and intentional lighting. Visitors can orbit, zoom, select points of interest, and change the environment. A short panel explains the controls. The final image is captured from the browser after testing the interactions.
