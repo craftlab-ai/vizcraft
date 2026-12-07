@@ -1,34 +1,35 @@
 # VizCraft
 
-Skill em português brasileiro para transformar uma ideia em um mundo 3D interativo que possa ser aberto no navegador. A entrega padrão é um projeto web executável, não apenas uma descrição ou uma imagem.
+A skill for turning an idea into an interactive 3D world that runs in a web browser. The default deliverable is a runnable web project, not just a description or still image.
 
-## O que ela faz
+## What it does
 
-- Planeja uma cena com identidade visual, composição e escala legível.
-- Constrói geometria, luz, materiais, atmosfera e movimento em Three.js.
-- Inclui exploração por mouse/toque, objetos clicáveis e controles acessíveis.
-- Testa a cena em navegador, corrige problemas visíveis e entrega arquivos e captura.
+- Plans a scene with a clear visual identity, composition, and readable scale.
+- Builds geometry, lighting, materials, atmosphere, and motion with Three.js.
+- Adds mouse/touch exploration, clickable objects, and accessible controls.
+- Tests the scene in a browser, fixes visible issues, and delivers the files and a screenshot.
 
-## Começar
+## Get started
 
-1. Instale a skill copiando `SKILL.md` para a pasta de skills do seu agente.
-2. Peça uma cena, por exemplo: "Cria uma vila de fantasia explorável ao entardecer."
-3. O agente deve entregar um diretório com `index.html`, instruções para executar e uma captura real da cena.
+1. Install the skill by copying `SKILL.md` into your agent's skills folder.
+2. Ask for a scene, for example: "Create an explorable fantasy village at dusk."
+3. The agent should deliver a directory with `index.html`, run instructions, and a real screenshot of the scene.
 
-A receita inicial em `examples/vila-fantasia/` é um protótipo web que carrega Three.js 0.187.0 e OrbitControls de uma versão fixada do jsDelivr. É necessário acesso à internet quando a biblioteca não está em cache. Sirva o diretório com um servidor local (`python -m http.server`) e abra o endereço indicado no terminal.
+The starter recipe in `examples/vila-fantasia/` is a web prototype that loads Three.js 0.187.0 and OrbitControls from pinned jsDelivr URLs. Internet access is required on first load when the library is not cached. Serve the directory with a local server (`python -m http.server`) and open the address shown in the terminal.
 
-## O que diferencia a entrega
+## What makes the result work
 
-A cena começa com um enquadramento composto, objetos com formas distintas e iluminação intencional. O visitante pode orbitar, aproximar, selecionar pontos de interesse e alternar controles de ambiente. Um painel curto explica os controles. A imagem final é capturada do navegador após testar a interação.
+The scene starts with a composed view, distinct object shapes, and intentional lighting. Visitors can orbit, zoom, select points of interest, and change the environment. A short panel explains the controls. The final image is captured from the browser after testing the interactions.
 
-## Limites honestos
+## Honest limits
 
-A qualidade depende do ambiente e dos recursos disponíveis. Se o agente não puder executar um navegador, deve dizer que a validação visual não foi feita. Para modelos científicos ou históricos, fatos precisam de fonte; detalhes decorativos não são evidência. Não copie mapas, personagens ou assets protegidos.
+Quality depends on the environment and available resources. If the agent cannot run a browser, it should say visual validation was not performed. Scientific or historical models need sourced facts; decorative details are not evidence. Do not copy maps, characters, or protected assets.
 
-## Estrutura
+## Repository layout
 
-- `SKILL.md`: instruções de produção e verificação.
-- `examples/vila-fantasia/`: exemplo interativo que demonstra o fluxo.
-- `examples/vila-fantasia/README.md`: como abrir e o que testar.
+- `SKILL.md`: production and verification instructions.
+- `examples/README.md`: index of the three demo worlds and run instructions.
+- `examples/vila-fantasia/`: interactive example that demonstrates the workflow.
+- `examples/vila-fantasia/README.md`: how to run and test the example.
 
-Inspirada em criadores de mundos 3D, incluindo a referência explorável compartilhada pelo autor. Código e texto próprios.
+Inspired by interactive 3D world creators, including the explorable reference shared by the author. Original code and text.

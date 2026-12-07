@@ -1,33 +1,33 @@
-# Vila Fantasia: Bosque das Lanternas
+# Fantasy Village: Lanternwood
 
-Protótipo 3D interativo em Three.js, feito para demonstrar o resultado que a skill VizCraft deve orientar.
+An interactive Three.js 3D prototype demonstrating the kind of result the VizCraft skill guides agents to build. The demo includes three selectable worlds: Lanternwood, Neon City, and Skybound Isle.
 
-## Abrir
+## Run it
 
-O exemplo usa Three.js 0.187.0 com versão fixada via jsDelivr; é necessário acesso à internet para carregar a biblioteca. Recomendado:
+The example uses Three.js 0.187.0 from a pinned jsDelivr URL, so internet access is needed to load the library. From this directory, run:
 
 ```bash
-cd examples/vila-fantasia
 python -m http.server 8000
 ```
 
-Acesse `http://localhost:8000`. A cena carrega Three.js 0.187.0 e OrbitControls de URLs fixas no jsDelivr; mantenha acesso à internet para carregar a biblioteca se ela não estiver em cache.
+Then open `http://localhost:8000` in a modern browser. Opening `index.html` directly may not work because browsers restrict ES module imports from `file://` URLs.
 
-## Controles
+## Controls
 
-- Arraste para orbitar, use a roda do mouse para zoom.
-- Clique/toque em um fragmento dourado para coletá-lo.
-- Use `E` ou o botão para coletar o fragmento mais próximo.
-- Escolha Bosque, Cidade Neon ou Ilha Suspensa para trocar de bioma.
-- Use passeio guiado para visitar os marcos, Lua para alternar a iluminação e mira para recentralizar.
+- Drag to orbit around the scene; use the mouse wheel to zoom.
+- Click or tap a landmark to read its description.
+- Use **Collect Nearby** or press **E** to collect a nearby light fragment.
+- Choose **Forest**, **Neon City**, or **Sky Isle** to switch worlds.
+- Use **Guided Tour** to move through the points of interest.
+- Use the moon button to toggle the day/night lighting.
+- Use the recenter button to return to the starting view.
 
-## Checklist do exemplo
+## Test checklist
 
-- [x] Cada bioma muda céu, ambiente, terreno, marcos e posição inicial da câmera.
-- [x] Orbitar e zoom são fornecidos por Three.js OrbitControls; botões são tocáveis em tela estreita.
-- [x] Coleta próxima aumenta o progresso uma vez por fragmento. Clique direto nos marcos também atualiza a ficha.
-- [x] Progresso e XP avançam juntos; reiniciar zera o progresso atual.
-- [x] Passeio guiado percorre pontos; reinício restaura a coleta do bioma atual.
-- [x] Validado em navegador desktop e mobile: canvas renderizado, troca de biomas, passeio guiado, alternância dia/noite, coleta por botão, layout mobile sem rolagem horizontal e console sem erros.
+1. Confirm the scene loads and the title and progress panel are visible.
+2. Switch through all three worlds and confirm each title and environment changes.
+3. Run the guided tour, toggle day/night, and recenter the camera.
+4. Select landmarks and collect a nearby fragment; confirm the progress and XP update.
+5. Check the page at desktop and narrow/mobile widths for clipping and overflow.
 
-A captura deve ser feita diretamente no navegador depois da verificação visual; não use uma imagem gerada ou uma prévia do código como prova.
+The environment uses original procedural geometry rather than third-party game assets. Browser checks and screenshots should be reported by the person making a new adaptation of this example.

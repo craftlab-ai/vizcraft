@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#101916">
-  <title>Vila Fantasia | VizCraft</title>
+  <title>Fantasy Worlds | VizCraft</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./style.css">
   <script type="importmap">
@@ -12,42 +12,42 @@
   </script>
 </head>
 <body>
-  <main class="experience" aria-label="Vila Fantasia, cena 3D interativa">
-    <div id="scene" aria-label="Mundo 3D. Arraste para olhar ao redor; role para aproximar."></div>
+  <main class="experience" aria-label="Fantasy Worlds, interactive 3D scene">
+    <div id="scene" aria-label="3D world. Drag to look around; scroll to zoom."></div>
     <header class="topbar">
-      <a class="brand" href="#inicio" aria-label="VizCraft, início"><span class="brand-mark">V</span><span><strong>VIZCRAFT</strong><small>WORLD STUDIO · DEMO</small></span></a>
-      <div class="world-title"><span class="eyebrow">UM LUGAR PARA EXPLORAR</span><h1 id="world-title">Bosque das Lanternas</h1></div>
-      <div class="score" aria-live="polite"><span class="score-icon">✦</span><span><b id="crystal-count">0 / 8</b><small>FRAGMENTOS</small></span><span class="score-divider"></span><span><b id="xp-count">0 XP</b><small>EXPERIÊNCIA</small></span></div>
+      <a class="brand" href="#scene" aria-label="VizCraft home"><span class="brand-mark">V</span><span><strong>VIZCRAFT</strong><small>WORLD STUDIO · DEMO</small></span></a>
+      <div class="world-title"><span class="eyebrow">A PLACE TO EXPLORE</span><h1 id="world-title">Lanternwood</h1></div>
+      <div class="score" aria-live="polite"><span class="score-icon">✦</span><span><b id="crystal-count">0 / 8</b><small>FRAGMENTS</small></span><span class="score-divider"></span><span><b id="xp-count">0 XP</b><small>EXPERIENCE</small></span></div>
     </header>
     <aside class="left-panel">
-      <div class="panel-kicker"><span class="live-dot"></span> ROTA DE DESCOBERTA</div>
-      <h2 id="mission-title">Luzes perdidas</h2>
-      <p id="mission-copy">Encontre os 8 fragmentos luminosos espalhados pelo bosque.</p>
+      <div class="panel-kicker"><span class="live-dot"></span> DISCOVERY ROUTE</div>
+      <h2 id="mission-title">Lost Lights</h2>
+      <p id="mission-copy">Find the 8 glowing fragments scattered throughout the forest.</p>
       <div class="progress-track"><span id="progress-fill"></span></div>
-      <div class="progress-caption"><span>PROGRESSO</span><span id="progress-value">0%</span></div>
+      <div class="progress-caption"><span>PROGRESS</span><span id="progress-value">0%</span></div>
       <div class="divider"></div>
-      <div class="selected-label">PONTO DE INTERESSE</div>
-      <h3 id="poi-title">Escolha um lugar</h3>
-      <p id="poi-copy" class="poi-copy">Toque em um marco brilhante para saber mais.</p>
-      <button id="collect-near" class="collect-button"><span>✦</span> Coletar perto de mim <kbd>E</kbd></button>
+      <div class="selected-label">POINT OF INTEREST</div>
+      <h3 id="poi-title">Choose a landmark</h3>
+      <p id="poi-copy" class="poi-copy">Select a glowing landmark to learn more.</p>
+      <button id="collect-near" class="collect-button"><span>✦</span> Collect Nearby <kbd>E</kbd></button>
     </aside>
     <footer class="bottom-panel">
-      <div class="world-switch" aria-label="Escolher mundo">
-        <button class="world-chip active" data-world="forest"><span class="chip-icon forest-icon">♧</span><span><b>Bosque</b><small>lanternas & névoa</small></span></button>
-        <button class="world-chip" data-world="city"><span class="chip-icon city-icon">▥</span><span><b>Cidade Neon</b><small>ruas depois da chuva</small></span></button>
-        <button class="world-chip" data-world="island"><span class="chip-icon island-icon">◒</span><span><b>Ilha Suspensa</b><small>ruínas entre nuvens</small></span></button>
+      <div class="world-switch" aria-label="Choose a world">
+        <button class="world-chip active" data-world="forest"><span class="chip-icon forest-icon">♧</span><span><b>Forest</b><small>lanterns & mist</small></span></button>
+        <button class="world-chip" data-world="city"><span class="chip-icon city-icon">▥</span><span><b>Neon City</b><small>rain-soaked streets</small></span></button>
+        <button class="world-chip" data-world="island"><span class="chip-icon island-icon">◒</span><span><b>Skybound Isle</b><small>ruins among clouds</small></span></button>
       </div>
       <div class="controls-row">
-        <span class="hint"><kbd>ARRASTAR</kbd> olhar <kbd>RODA</kbd> zoom <kbd>E</kbd> coletar</span>
+        <span class="hint"><kbd>DRAG</kbd> look <kbd>SCROLL</kbd> zoom <kbd>E</kbd> collect</span>
         <div class="action-buttons">
-          <button id="tour-button" class="action-button"><span>▷</span> Passeio guiado</button>
-          <button id="night-button" class="icon-button" aria-label="Alternar dia e noite" title="Alternar dia e noite">☾</button>
-          <button id="reset-button" class="icon-button" aria-label="Voltar ao início" title="Voltar ao início">⌖</button>
+          <button id="tour-button" class="action-button"><span>▷</span> Guided Tour</button>
+          <button id="night-button" class="icon-button" aria-label="Toggle day and night" title="Toggle day and night">☾</button>
+          <button id="reset-button" class="icon-button" aria-label="Return to start" title="Return to start">⌖</button>
         </div>
       </div>
     </footer>
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
-    <div class="corner-note"><span class="corner-line"></span> UM MUNDO PEQUENO, FEITO PARA SER DESCOBERTO</div>
+    <div class="corner-note"><span class="corner-line"></span> A SMALL WORLD, MADE TO BE DISCOVERED</div>
   </main>
   <script type="module" src="./src/main.js"></script>
 </body>
